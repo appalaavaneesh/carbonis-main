@@ -1,0 +1,20 @@
+{
+  "name": "carbonis",
+  "version": "1.0.0",
+  "description": "Carbonis Full Stack App",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start:server": "npm run start --prefix server",
+    "start:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.13.1"
+  }
+}
